@@ -1,4 +1,67 @@
+
 #EXTM3U
+
+#EXTINF:-1 tvg-id="zerostreams.a96973e26e41e7e4" tvg-name="NBA | Golden State Warriors vs Toronto Raptors" group-title="NBA" x-stream-status="unverified",NBA | Golden State Warriors vs Toronto Raptors
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://admin2.formaturamaxi.com.br/nba3.m3u8
+
+#EXTINF:-1 tvg-id="zerostreams.69f82e9ce08bb5a8" tvg-name="NBA | New York Knicks vs Washington Wizards" group-title="NBA" x-stream-status="unverified",NBA | New York Knicks vs Washington Wizards
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://admin2.formaturamaxi.com.br/nba2.m3u8
+
+#EXTINF:-1 tvg-id="zerostreams.e603721945607098" tvg-name="NBA | Oklahoma City Thunder vs Charlotte Hornets" group-title="NBA" x-stream-status="unverified",NBA | Oklahoma City Thunder vs Charlotte Hornets
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://admin2.formaturamaxi.com.br/nba.m3u8
+
+#EXTINF:-1 tvg-id="zerostreams.9839392d458c9fcc" tvg-name="NBA | Cleveland Cavaliers vs Detroit Pistons" group-title="NBA" x-stream-status="unverified",NBA | Cleveland Cavaliers vs Detroit Pistons
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://admin2.formaturamaxi.com.br/nba6.m3u8
+
+#EXTINF:-1 tvg-id="zerostreams.4e05893217110266" tvg-name="NBA | Orlando Magic vs Brooklyn Nets" group-title="NBA" x-stream-status="unverified",NBA | Orlando Magic vs Brooklyn Nets
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://admin2.formaturamaxi.com.br/nba5.m3u8
+
+#EXTINF:-1 tvg-id="zerostreams.f1320cc92c40b210" tvg-name="NBA | Utah Jazz vs Boston Celtics" group-title="NBA" x-stream-status="unverified",NBA | Utah Jazz vs Boston Celtics
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://admin2.formaturamaxi.com.br/nba4.m3u8
+
+#EXTINF:-1 tvg-id="zerostreams.089a819cc5b47288" tvg-name="NBA | Chicago Bulls vs San Antonio Spurs" group-title="NBA" x-stream-status="unverified",NBA | Chicago Bulls vs San Antonio Spurs
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-12
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://admin.formaturamaxi.com.br/nba12.m3u8
+
+#EXTINF:-1 tvg-id="zerostreams.1a6a9aeb6646aa63" tvg-name="NBA | Houston Rockets vs Memphis Grizzlies" group-title="NBA" x-stream-status="unverified",NBA | Houston Rockets vs Memphis Grizzlies
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://admin2.formaturamaxi.com.br/nba8.m3u8
+
+#EXTINF:-1 tvg-id="zerostreams.a8921b46a11e8895" tvg-name="NBA | Los Angeles Clippers vs Miami Heat" group-title="NBA" x-stream-status="unverified",NBA | Los Angeles Clippers vs Miami Heat
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://admin2.formaturamaxi.com.br/nba7.m3u8
+
+#EXTINF:-1 tvg-id="zerostreams.f53396dafb2f0125" tvg-name="NBA | Los Angeles Lakers vs Minnesota Timberwolves" group-title="NBA" x-stream-status="unverified",NBA | Los Angeles Lakers vs Minnesota Timberwolves
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-10
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://admin2.formaturamaxi.com.br/nba10.m3u8
+
+#EXTINF:-1 tvg-id="zerostreams.f711b92fe87a4639" tvg-name="NBA | Phoenix Suns vs Milwaukee Bucks" group-title="NBA" x-stream-status="unverified",NBA | Phoenix Suns vs Milwaukee Bucks
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://admin2.formaturamaxi.com.br/nba9.m3u8
+
+#EXTINF:-1 tvg-id="zerostreams.d852b5a7042a7b36" tvg-name="NBA | Sacramento Kings vs New Orleans Pelicans" group-title="NBA" x-stream-status="unverified",NBA | Sacramento Kings vs New Orleans Pelicans
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-11
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://admin2.formaturamaxi.com.br/nba11.m3u8
+
+
 #EXTINF:-1 tvg-id="zerostreams.f711b92fe87a4639" tvg-name="NBA | Phoenix Suns vs Milwaukee Bucks" group-title="NBA" x-stream-status="unverified",NBA | Phoenix Suns vs Milwaukee Bucks
 #EXTVLCOPT:https://roxiestreams.info/nba-streams-9
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
