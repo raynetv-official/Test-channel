@@ -51,10 +51,7 @@ https://admin2.formaturamaxi.com.br/nba7.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 https://admin2.formaturamaxi.com.br/nba10.m3u8
 
-#EXTINF:-1 tvg-id="zerostreams.f711b92fe87a4639" tvg-name="NBA | Phoenix Suns vs Milwaukee Bucks" group-title="NBA" x-stream-status="unverified",NBA | Phoenix Suns vs Milwaukee Bucks
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-9
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
-https://admin2.formaturamaxi.com.br/nba9.m3u8
+
 
 #EXTINF:-1 tvg-id="zerostreams.d852b5a7042a7b36" tvg-name="NBA | Sacramento Kings vs New Orleans Pelicans" group-title="NBA" x-stream-status="unverified",NBA | Sacramento Kings vs New Orleans Pelicans
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-11
