@@ -1,31 +1,10 @@
+
 #EXTM3U
-#EXTINF:0 CUID="15116" tvg-name="Charlotte Hornets vs Portland Trail Blazers @ Dec 19 6:00 PM :NBA  01" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Charlotte Hornets vs Portland Trail Blazers @ Dec 19 6:00 PM :NBA  01
-http://line.conex-tivi.cc/live/R6GJ59/W1FHJP/1118739.ts
-#EXTINF:0 CUID="15117" tvg-name="Atlanta Hawks vs Orlando Magic @ Dec 19 7:00 PM :NBA  02" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Atlanta Hawks vs Orlando Magic @ Dec 19 7:00 PM :NBA  02
-http://line.conex-tivi.cc/live/R6GJ59/W1FHJP/1118740.ts
-#EXTINF:0 CUID="15118" tvg-name="Dallas Mavericks vs Chicago Bulls @ Dec 19 8:00 PM :NBA  03" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Dallas Mavericks vs Chicago Bulls @ Dec 19 8:00 PM :NBA  03
-http://line.conex-tivi.cc/live/R6GJ59/W1FHJP/1118741.ts
-#EXTINF:0 CUID="15119" tvg-name="Denver Nuggets vs Los Angeles Lakers @ Dec 19 9:00 PM :NBA  04" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",Denver Nuggets vs Los Angeles Lakers @ Dec 19 9:00 PM :NBA  04
-http://line.conex-tivi.cc/live/R6GJ59/W1FHJP/1118742.ts
-#EXTINF:0 CUID="15120" tvg-name=":NBA  05" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  05
-http://line.conex-tivi.cc/live/R6GJ59/W1FHJP/1118743.ts
-#EXTINF:0 CUID="15121" tvg-name=":NBA  06" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  06
-http://line.conex-tivi.cc/live/R6GJ59/W1FHJP/1118744.ts
-#EXTINF:0 CUID="15122" tvg-name=":NBA  07" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  07
-http://line.conex-tivi.cc/live/R6GJ59/W1FHJP/1118745.ts
-#EXTINF:0 CUID="15123" tvg-name=":NBA  08" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  08
-http://line.conex-tivi.cc/live/R6GJ59/W1FHJP/1118746.ts
-#EXTINF:0 CUID="15124" tvg-name=":NBA  09" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  09
-http://line.conex-tivi.cc/live/R6GJ59/W1FHJP/1118747.ts
-#EXTINF:0 CUID="15125" tvg-name=":NBA  10" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  10
-http://line.conex-tivi.cc/live/R6GJ59/W1FHJP/1118748.ts
-#EXTINF:0 CUID="15126" tvg-name=":NBA  11" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  11
-http://line.conex-tivi.cc/live/R6GJ59/W1FHJP/1118749.ts
-#EXTINF:0 CUID="15127" tvg-name=":NBA  12" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",:NBA  12
-http://line.conex-tivi.cc/live/R6GJ59/W1FHJP/1118750.ts
-#EXTINF:0 CUID="15128" tvg-name="NBA 13 :" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",NBA 13 :
-http://line.conex-tivi.cc/live/R6GJ59/W1FHJP/1118751.ts
-#EXTINF:0 CUID="15129" tvg-name="NBA 14 :" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",NBA 14 :
-http://line.conex-tivi.cc/live/R6GJ59/W1FHJP/1118752.ts
-#EXTINF:0 CUID="15130" tvg-name="NBA 15 :" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" group-title="USA┃ NBA PPV VIP",NBA 15 :
-http://line.conex-tivi.cc/live/R6GJ59/W1FHJP/1118753.ts
+#EXTINF:-1 tvg-id="" group-title="NBA",New York Knicks vs San Antonio Spurs
+https://example.com/knicks-vs-spurs.m3u8
+#EXTINF:-1 tvg-id="" group-title="NBA",Boston Celtics vs Miami Heat
+https://example.com/celtics-vs-heat.m3u8
+#EXTINF:-1 tvg-id="" group-title="NBA",Los Angeles Lakers vs Philadelphia 76ers
+https://example.com/lakers-vs-76ers.m3u8
+#EXTINF:-1 tvg-id="" group-title="NBA",Minnesota Timberwolves vs Oklahoma City Thunder
+https://example.com/timberwolves-vs-thunder.m3u8
