@@ -1,10 +1,18 @@
 
 #EXTM3U
-#EXTINF:-1 tvg-id="" group-title="NBA",New York Knicks vs San Antonio Spurs
-https://example.com/knicks-vs-spurs.m3u8
-#EXTINF:-1 tvg-id="" group-title="NBA",Boston Celtics vs Miami Heat
-https://example.com/celtics-vs-heat.m3u8
-#EXTINF:-1 tvg-id="" group-title="NBA",Los Angeles Lakers vs Philadelphia 76ers
-https://example.com/lakers-vs-76ers.m3u8
-#EXTINF:-1 tvg-id="" group-title="NBA",Minnesota Timberwolves vs Oklahoma City Thunder
-https://example.com/timberwolves-vs-thunder.m3u8
+#EXTINF:-1 tvg-id="" group-title="NBA",Portland Trail Blazers vs Washington Wizards
+https://example.com/nba1.m3u8
+#EXTINF:-1 tvg-id="" group-title="NBA",Charlotte Hornets vs Atlanta Hawks
+https://example.com/nba2.m3u8
+#EXTINF:-1 tvg-id="" group-title="NBA",Indiana Pacers vs Utah Jazz
+https://example.com/nba3.m3u8
+#EXTINF:-1 tvg-id="" group-title="NBA",New Orleans Pelicans vs Brooklyn Nets
+https://example.com/nba4.m3u8
+#EXTINF:-1 tvg-id="" group-title="NBA",Toronto Raptors vs Orlando Magic
+https://example.com/nba5.m3u8
+#EXTINF:-1 tvg-id="" group-title="NBA",Detroit Pistons vs Chicago Bulls
+https://example.com/nba6.m3u8
+#EXTINF:-1 tvg-id="" group-title="NBA",Phoenix Suns vs Dallas Mavericks
+https://example.com/nba7.m3u8
+#EXTINF:-1 tvg-id="" group-title="NBA",Memphis Grizzlies vs Los Angeles Clippers
+https://example.com/nba8.m3u8
